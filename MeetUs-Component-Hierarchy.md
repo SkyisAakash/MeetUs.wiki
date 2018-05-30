@@ -17,8 +17,8 @@
 ![DashBoard](https://s26.postimg.cc/ih2up2wzt/dash_board.png)
 
 # Calendar
-* SearchResultEventIndex (empty search criteria for new page)
-  - SearchResultEventIndexItem
+* SearchResultEventIndex (empty search criteria for new page) (reusable)
+  - SearchResultEventIndexItem (reusable)
 * FilterAndCalenderContainer
   - FilterOptionsContainer
   - Calender
@@ -49,6 +49,10 @@
 * Event Date/Time/Location
 # Search Group/Meeting
 * GroupCategoryIndex
+* SearchResultEventIndex (reusable)
+  - SearchResultEventIndexItem (reusable)
+
+![SearchBox](https://s26.postimg.cc/chf3l3jtl/Search.png)
 # Meeting RSVP
 * RSVPContainer(reusable)
   - RSVPForm
