@@ -17,8 +17,12 @@
 ![DashBoard](https://s26.postimg.cc/ih2up2wzt/dash_board.png)
 
 # Calendar
+* FilterOptionsContainer
+* Calander
 * SearchResultEventIndex (empty search criteria for new page) (reusable)
   - SearchResultEventIndexItem (reusable)
+
+![Calander Search](https://s26.postimg.cc/tvzbtjoq1/Calander.png)
 * FilterAndCalenderContainer
   - FilterOptionsContainer
   - Calender
