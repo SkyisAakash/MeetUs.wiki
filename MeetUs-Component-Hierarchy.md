@@ -1,0 +1,52 @@
+# General
+## App
+* NavBar
+* MainPage  (all other Components are rendered inside here)
+* Footer
+# Session Form
+* SessionFormContainer
+  - SessionForm
+
+![Session Page](https://s33.postimg.cc/claf6vbfj/Session_Page.png)
+# Dashboard
+* MemberHomeHeaderContainer
+* SearchBarContainer (can be reused!)
+* SearchResultGroupsIndex (empty search criteria for new dashboard)
+  - SearchResultGroupsIndexItem
+
+# Calendar
+* SearchResultEventIndex (empty search criteria for new page)
+  - SearchResultEventIndexItem
+* FilterAndCalenderContainer
+  - FilterOptionsContainer
+  - Calender
+# Group Show
+* GroupHeadingContainer
+  - GroupInfoNavContainer
+* GroupInfoContainer
+  - EventContainer(for the next event)
+  - MoreInfoContainer
+    * DescriptionOfGroup
+    * UserItem (organizer)(reusable)
+    * UserItemIndex (members of group)(reusable)
+    * PhotosIndex
+  - EventIndex (for this group) (reusable)
+    * EventIndexItem (for this group) (reusable)
+
+# Event Show
+* EventHeading
+  - EventIndexItem(reusable)
+  - RSVPContainer(reusable)
+* EventInfo
+  - EventProfilePic
+  - EventDetails
+  - UserItemIndex (Attendees)(reusable)
+  - OtherInfo
+    * OtherMeetupsFromSameGroup
+    * Sponsors
+* Event Date/Time/Location
+# Search Group/Meeting
+* GroupCategoryIndex
+# Meeting RSVP
+* RSVPContainer(reusable)
+  - RSVPForm
