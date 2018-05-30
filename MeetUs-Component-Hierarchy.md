@@ -14,6 +14,8 @@
 * SearchResultGroupsIndex (empty search criteria for new dashboard)
   - SearchResultGroupsIndexItem
 
+![DashBoard](https://s26.postimg.cc/ih2up2wzt/dash_board.png)
+
 # Calendar
 * SearchResultEventIndex (empty search criteria for new page)
   - SearchResultEventIndexItem
