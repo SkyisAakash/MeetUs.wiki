@@ -50,6 +50,7 @@
   - OtherInfo
     * OtherMeetupsFromSameGroup
     * Sponsors
+![EventShow](https://s26.postimg.cc/8h7y8tbc9/Event_Show.png)
 * Event Date/Time/Location
 # Search Group/Meeting
 * GroupCategoryIndex
