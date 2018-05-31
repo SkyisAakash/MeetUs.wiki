@@ -1,4 +1,5 @@
 # Sample State
+```
 { 
   entities : {
               users: {
@@ -73,3 +74,4 @@
           },
   session: { id: 57 }
 }
+```
