@@ -71,7 +71,7 @@
 | url | string | not null |
 | user_id | integer | not null, Foreign Key, indexed |
 
-## event_user_index for RSVPs
+## event_index for RSVPs
 
 | Column Name | DataType | Details |
 |-------------|----------|---------|
