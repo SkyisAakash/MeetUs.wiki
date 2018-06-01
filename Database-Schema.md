@@ -16,6 +16,14 @@
 | title | String | not null, indexed, unique |
 |description | text | |
 
+## Categories
+
+| Column Name | DataType | Details |
+|-------------|----------|---------|
+| id | Integer | not null, Primary Key |
+| title | String | not null, indexed, unique |
+|description | text | |
+
 ## Events
 
 
