@@ -16,6 +16,7 @@
 | id | Integer | not null, Primary Key |
 | title | String | not null, indexed, unique |
 |description | text | |
+| organizer_id | Integer | not null, indexed, foreign key |
 
 ## Categories
 
@@ -33,6 +34,7 @@
 | id | Integer | not null, Primary Key |
 | title | String | not null, indexed, unique |
 |description | text | |
+| organizer_id | Integer | not null, indexed, foreign key |
 | address | Text | not null |
 | start_date | Date | not null, indexed |
 | end_date | Date | not null |
