@@ -48,9 +48,8 @@
   - EventDetails
   - UserItemIndex (Attendees)(reusable)
   - OtherInfo
-    * OtherMeetupsFromSameGroup
-    * Sponsors
-* Event Date/Time/Location
+  - OtherMeetupsFromSameGroup
+  - Event Date/Time/Location
 
 ![EventShow](https://s26.postimg.cc/8h7y8tbc9/Event_Show.png)
 # Search Group/Meeting
