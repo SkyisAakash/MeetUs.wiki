@@ -57,9 +57,7 @@
 ![EventShow](https://s26.postimg.cc/n61om9ou1/Event_Show_1.png)
 
 # Search Group/Meeting
-* GroupCategoryIndex
-* SearchResultEventIndex (reusable)
-  - SearchResultEventIndexItem (reusable)
+* GroupCategoryList
 
 ![SearchBox](https://s26.postimg.cc/yv5oa8nih/Search1.png)
 
