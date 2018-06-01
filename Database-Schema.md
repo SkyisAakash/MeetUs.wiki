@@ -5,6 +5,7 @@
 |-------------|----------|---------|
 | id          | Integer  | not null, Primary Key |
 | name | String | not null |
+| email | String | not null |
 | password digest | String | not null |
 | session token | String | not null, indexed, unique |
 
