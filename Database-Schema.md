@@ -4,8 +4,8 @@
 | Column Name | DataType | Details |
 |-------------|----------|---------|
 | id          | Integer  | not null, Primary Key |
-| username | String | not null, indexed, unique |
-| email | String | not null |
+| username | String | not null|
+| email | String | not null, indexed, unique  |
 | password digest | String | not null |
 | session token | String | not null, indexed, unique |
 
