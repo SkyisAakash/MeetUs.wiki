@@ -19,7 +19,7 @@
 * `Delete /api/groups/:id` - remove a group
 
 ## events
-* `GET /api/groups` - returns relevant events ( filtered by relevant params )
-* `GET /api/groups/:id` - returns event
-* `POST /api/groups` - creates an event
-* `Delete /api/groups/:id` - remove an event
+* `GET /api/events` - returns relevant events ( filtered by relevant params )
+* `GET /api/events/:id` - returns event
+* `POST /api/events` - creates an event
+* `Delete /api/events/:id` - remove an event
