@@ -9,8 +9,8 @@
 
 ![Session Page](https://s26.postimg.cc/6ia6jph6x/session_page.png)
 # Dashboard
-* MemberHomeHeaderContainer
-* SearchBarContainer (can be reused!)
+* MemberHomeHeader
+* SearchBar (can be reused!)
 * SearchResultGroupsIndex (empty search criteria for new dashboard)
   - SearchResultGroupsIndexItem
 
@@ -21,38 +21,26 @@
 * Calander
 * SearchResultEventIndex (empty search criteria for new page) (reusable)
   - SearchResultEventIndexItem (reusable)
-* FilterAndCalenderContainer
-  - FilterOptionsContainer
+* FilterOptionsAndCalender
   - Calender
 
 ![Calander Search](https://s26.postimg.cc/d8qnt5ri1/Calander1.png)
 
 # Group Show
-* GroupHeadingContainer
-  - GroupInfoNavContainer
-* GroupInfoContainer
-  - EventContainer(for the next event)
-  - MoreInfoContainer
-    * DescriptionOfGroup
-    * UserItem (organizer)(reusable)
-    * UserItemIndex (members of group)(reusable)
-    * PhotosIndex
-  - EventIndex (for this group) (reusable)
-    * EventIndexItem (for this group) (reusable)
+* GroupHeader
+* EventIndexItem(for the next event)
+* UserItem (organizer)(reusable)
+* UserItemIndex (members of group)(reusable)
+* EventIndex (for this group) (reusable, used twice on same page)
+   - EventIndexItem (for this group) (reusable)
 
 ![group show](https://s26.postimg.cc/piovyocah/Group_show2.png)
 
 # Event Show
-* EventHeading
-  - EventIndexItem(reusable)
-  - RSVPContainer(reusable)
+* EventHeader
+* RSVPContainer(reusable)
 * EventInfo
-  - EventProfilePic
-  - EventDetails
   - UserItemIndex (Attendees)(reusable)
-  - OtherInfo
-  - OtherMeetupsFromSameGroup
-  - Event Date/Time/Location
 
 ![EventShow](https://s26.postimg.cc/craps6hy1/Event_Show_2.png)
 
