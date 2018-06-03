@@ -31,8 +31,7 @@
 * EventIndexItem(for the next event)
 * UserItem (organizer)(reusable)
 * UserItemIndex (members of group)(reusable)
-* EventIndex (for this group) (reusable, used twice on same page)
-   - EventIndexItem (for this group) (reusable)
+* EventIndexItem (for this group) (reusable)
 
 ![group show](https://s26.postimg.cc/piovyocah/Group_show2.png)
 
