@@ -40,7 +40,7 @@
   - EventIndex (for this group) (reusable)
     * EventIndexItem (for this group) (reusable)
 
-![group show](https://s26.postimg.cc/m3ri3pql5/group_show.png)
+![group show](https://s26.postimg.cc/piovyocah/Group_show2.png)
 
 # Event Show
 * EventHeading
@@ -54,7 +54,7 @@
   - OtherMeetupsFromSameGroup
   - Event Date/Time/Location
 
-![EventShow](https://s26.postimg.cc/n61om9ou1/Event_Show_1.png)
+![EventShow](https://s26.postimg.cc/craps6hy1/Event_Show_2.png)
 
 # Search Group/Meeting
 * GroupCategoryList
