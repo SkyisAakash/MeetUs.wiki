@@ -8,7 +8,7 @@
 * `/events/:eventId/RSVP` - event RSVP
 
 # `API Endpoints`
-## users`
+## `users`
 * `GET /api/users` - returns the user information for the User Search feature
 * `POST /api/users` - sign up
 
