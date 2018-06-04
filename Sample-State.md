@@ -11,7 +11,7 @@
                            },
                         2: {
                               id: 2,
-                              name: "sky",
+                              name: "mark",
                               group_ids: [1, 2],
                               event_ids: [5, 7]
                             }
