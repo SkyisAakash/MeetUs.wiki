@@ -72,6 +72,12 @@
           login: ["Incorrect username/password combination"],
           eventform: ["Event title cannot be blank"],
           },
-  session: { id: 57 }
+  session: { 
+             current_user: {
+                             id: 57,
+                             username: "sky",
+                             email: "this_is_gonna_be_tough@meetUs.com"                  
+                           }
+            }
 }
 ```
