@@ -1,4 +1,4 @@
-# Frontend Routes
+# `Frontend Routes`
 * `/login`
 * `/signup`
 * `/events` - event dashboard
@@ -7,19 +7,19 @@
 * `/groups/:groupId` - group show
 * `/events/:eventId/RSVP` - event RSVP
 
-# API Endpoints
-## users
+# `API Endpoints`
+## users`
 * `GET /api/users` - returns the user information for the User Search feature
 * `POST /api/users` - sign up
 
-## groups
+## `groups`
 * `GET /api/groups` - returns relevant groups ( filtered by relevant params )
 * `GET /api/groups/:id` - returns group
 * `POST /api/groups` - creates a group
-* `Delete /api/groups/:id` - remove a group
+* `DELETE /api/groups/:id` - remove a group
 
-## events
+## `events`
 * `GET /api/events` - returns relevant events ( filtered by relevant params )
 * `GET /api/events/:id` - returns event
 * `POST /api/events` - creates an event
-* `Delete /api/events/:id` - remove an event
+* `DELETE /api/events/:id` - remove an event
