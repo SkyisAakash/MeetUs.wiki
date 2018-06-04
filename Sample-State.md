@@ -8,13 +8,13 @@
                               name: "sky",
                               group_ids: [1, 2],
                               event_ids: [5, 7]
-                        },
+                           },
                         2: {
                               id: 2,
                               name: "sky",
                               group_ids: [1, 2],
                               event_ids: [5, 7]
-                        }
+                            }
                       },
               groups: {
                          5: {
@@ -25,8 +25,7 @@
                                photos: ["./assets/pictures/group51.png", "./assets/pictures/group52.png"],
                                event_ids: [1,2,3],
                                user_ids: [3,4,5]
-                         
-                         },
+                            },
                          6: {
                                id: 6,
                                title: "Health Services",
@@ -35,8 +34,7 @@
                                photos: ["./assets/pictures/group61.png", "./assets/pictures/group62.png"],
                                event_ids: [],
                                user_ids: [5]
-                         
-                         }
+                            }
                       },
               events: {
                          10: {
@@ -50,7 +48,7 @@
                                 end_date: "21102018",
                                 start_time: "113400",
                                 end_time: "152000"
-                         },
+                             },
                          12: {
                                 id: 12,
                                 title: "Cuddle Dogs",
@@ -62,8 +60,8 @@
                                 end_date: "23102018",
                                 start_time: "113400",
                                 end_time: "152000"
-                         }
-              }
+                              }
+                       }
               categories: {
                          3: {
                                 id: 3,
@@ -71,7 +69,7 @@
                                 description: "Find out what's happening in Tech Meetup groups around the world 
                                               and start meeting up with the ones near you"
                              }
-             },
+                          },
   ui: {
         loading: true/false
       },
