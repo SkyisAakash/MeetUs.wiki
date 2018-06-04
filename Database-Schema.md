@@ -20,15 +20,6 @@
 |description | text | |
 |image_url|string| |
 
-## ```categories```
-
-| Column Name | DataType | Details |
-|-------------|----------|---------|
-| id | Integer | not null, Primary Key |
-| title | String | not null, indexed, unique |
-|description | text | |
-|image_url|string| |
-
 ## ```events```
 
 
