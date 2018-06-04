@@ -11,7 +11,7 @@ Meetus, is a [meetup.com](https://www.meetup.com/) clone which allows users to f
 * Smooth, bug-free navigation
 
 ## 3. Search group by name (06/06/2018, 1.5 days)
-* Users can search groups based on category/title without logging in
+* Users can search groups based on title without logging in
 * Users can select category box to go to the list of groups
 * Adequate styling
 * Adequate and appropriate seeds to demonstrate the feature
