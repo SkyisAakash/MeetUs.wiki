@@ -8,6 +8,7 @@
 | email | String | not null, indexed, unique  |
 | password digest | String | not null |
 | session token | String | not null, indexed, unique |
+|image_url|string| |
 
 ## ```groups```
 
@@ -44,14 +45,6 @@
 | end_time | Time | not null |
 | group_id | Integer | not null, Foreign Key, indexed |
 |image_url|string| |
-
-## ```user_images```
-
-| Column Name | DataType | Details |
-|-------------|----------|---------|
-|id|Integer|not null, Primary Key|
-| url | string | not null |
-| user_id | integer | not null, Foreign Key, indexed |
 
 ## ```event_index``` for RSVPs
 
