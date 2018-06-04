@@ -1,5 +1,5 @@
 # Sample State for meetUs
-```
+```javascript
 { 
   entities : {
               users: {
