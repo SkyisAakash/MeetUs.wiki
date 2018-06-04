@@ -1,4 +1,4 @@
-# `Frontend Routes`
+# Frontend Routes
 * `/login`
 * `/signup`
 * `/events` - event dashboard
@@ -7,7 +7,7 @@
 * `/groups/:groupId` - group show
 * `/events/:eventId/RSVP` - event RSVP
 
-# `API Endpoints`
+# API Endpoints
 ## `users`
 * `GET /api/users` - returns the user information for the User Search feature
 * `POST /api/users` - sign up
