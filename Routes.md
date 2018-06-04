@@ -5,6 +5,7 @@
 * `/groups` - group dashboard
 * `/events/:eventId` - event show
 * `/groups/:groupId` - group show
+* `/events/:groupId/events` - event show
 * `/events/:eventId/RSVP` - event RSVP
 
 # API Endpoints
