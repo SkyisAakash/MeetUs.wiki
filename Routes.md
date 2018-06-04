@@ -14,13 +14,13 @@
 * `POST /api/users` - sign up
 
 ## `groups`
-* `GET /api/groups` - returns relevant groups ( filtered by relevant params )
+* `GET /api/groups` - returns relevant groups using search ( filtered by relevant params )
 * `GET /api/groups/:id` - returns group
 * `POST /api/groups` - creates a group
 * `DELETE /api/groups/:id` - remove a group
 
 ## `events`
-* `GET /api/events` - returns relevant events ( filtered by relevant params )
+* `GET /api/events` - returns relevant events using search ( filtered by relevant params )
 * `GET /api/events/:id` - returns event
 * `POST /api/events` - creates an event
 * `DELETE /api/events/:id` - remove an event
