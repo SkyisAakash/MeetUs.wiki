@@ -17,6 +17,7 @@
 | organizer_id | Integer | not null, indexed, foreign key |
 | title | String | not null, indexed, unique |
 |description | text | |
+|image_url|string| |
 
 ## ```categories```
 
@@ -25,6 +26,7 @@
 | id | Integer | not null, Primary Key |
 | title | String | not null, indexed, unique |
 |description | text | |
+|image_url|string| |
 
 ## ```events```
 
@@ -41,30 +43,7 @@
 | start_time | Time | not null, indexed |
 | end_time | Time | not null |
 | group_id | Integer | not null, Foreign Key, indexed |
-
-## ```group_images```
-
-| Column Name | DataType | Details |
-|-------------|----------|---------|
-|id|Integer|not null, Primary Key|
-| url | string | not null |
-| group_id | integer | not null, Foreign Key, indexed |
-
-## ```event_images```
-
-| Column Name | DataType | Details |
-|-------------|----------|---------|
-|id|Integer|not null, Primary Key|
-| url | string | not null |
-| event_id | integer | not null, Foreign Key, indexed |
-
-## ```category_images```
-
-| Column Name | DataType | Details |
-|-------------|----------|---------|
-|id|Integer|not null, Primary Key|
-| url | string | not null |
-| category_id | integer | not null, Foreign Key, indexed |
+|image_url|string| |
 
 ## ```user_images```
 
