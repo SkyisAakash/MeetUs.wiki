@@ -1,4 +1,4 @@
-Meetus, is a meetup.com clone, which allows users to find groups and events around them to join to share their passion with people with same interests. Do more of what you enjoy with meetus!
+Meetus, is a [meetup.com](www.meetup.com) clone which allows users to find groups and events around them to join to share their passion with people with same interests. Do more of what you enjoy with meetus!
 
 ## 1. New account creation, login, and guest/demo login (06/05/2018, 1.5 days)
 * Users can sign up, sign in, log out
