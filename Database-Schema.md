@@ -1,5 +1,5 @@
 # Schema Information
-## Users
+## ```users```
 
 | Column Name | DataType | Details |
 |-------------|----------|---------|
@@ -9,16 +9,16 @@
 | password digest | String | not null |
 | session token | String | not null, indexed, unique |
 
-## Groups
+## ```groups```
 
 | Column Name | DataType | Details |
 |-------------|----------|---------|
 | id | Integer | not null, Primary Key |
-| title | String | not null, indexed, unique |
-|description | text | |
 | organizer_id | Integer | not null, indexed, foreign key |
+| title | String | not null, indexed, unique |
+|description | text | |
 
-## Categories
+## ```categories```
 
 | Column Name | DataType | Details |
 |-------------|----------|---------|
@@ -26,15 +26,15 @@
 | title | String | not null, indexed, unique |
 |description | text | |
 
-## Events
+## ```events```
 
 
 | Column Name | DataType | Details |
 |-------------|----------|---------|
 | id | Integer | not null, Primary Key |
-| title | String | not null, indexed, unique |
-|description | text | |
 | organizer_id | Integer | not null, indexed, foreign key |
+| title | String | not null, indexed, unique |
+|description | text | |
 | address | Text | not null |
 | start_date | Date | not null, indexed |
 | end_date | Date | not null |
@@ -42,7 +42,7 @@
 | end_time | Time | not null |
 | group_id | Integer | not null, Foreign Key, indexed |
 
-## Groupimages
+## ```group_images```
 
 | Column Name | DataType | Details |
 |-------------|----------|---------|
@@ -50,7 +50,7 @@
 | url | string | not null |
 | group_id | integer | not null, Foreign Key, indexed |
 
-## Eventimages
+## ```event_images```
 
 | Column Name | DataType | Details |
 |-------------|----------|---------|
@@ -58,7 +58,7 @@
 | url | string | not null |
 | event_id | integer | not null, Foreign Key, indexed |
 
-## CategoryImages
+## ```category_images```
 
 | Column Name | DataType | Details |
 |-------------|----------|---------|
@@ -66,7 +66,7 @@
 | url | string | not null |
 | category_id | integer | not null, Foreign Key, indexed |
 
-## UserImages
+## ```user_images```
 
 | Column Name | DataType | Details |
 |-------------|----------|---------|
@@ -74,7 +74,7 @@
 | url | string | not null |
 | user_id | integer | not null, Foreign Key, indexed |
 
-## event_index for RSVPs
+## ```event_index``` for RSVPs
 
 | Column Name | DataType | Details |
 |-------------|----------|---------|
@@ -82,7 +82,7 @@
 |user_id| Integer| not null, Foreign Key |
 |event_id| Integer| not null, Foreign Key |
 
-## group_index
+## ```group_index```
 
 | Column Name | DataType | Details |
 |-------------|----------|---------|
