@@ -67,7 +67,7 @@
               categories: {
                          3: {
                                 id: 3,
-                                title: tech,
+                                title: "tech",
                                 description: "Find out what's happening in Tech Meetup groups around the world 
                                               and start meeting up with the ones near you"
                              }
