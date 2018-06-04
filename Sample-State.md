@@ -64,6 +64,13 @@
                                 end_time: "152000"
                          }
               }
+              categories: {
+                         3: {
+                                id: 3,
+                                title: tech,
+                                description: "Find out what's happening in Tech Meetup groups around the world 
+                                              and start meeting up with the ones near you"
+                             }
              },
   ui: {
         loading: true/false
