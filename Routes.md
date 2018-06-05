@@ -7,7 +7,7 @@
 * `/groups/:groupId` - group show
 * `/events/:groupId/events` - event show
 * `/events/:eventId/RSVP` - event RSVP
-* `/search/
+* `/search/` - search results
 
 # API Endpoints
 ## `users`
