@@ -1,7 +1,7 @@
 # MeetUs proposal
 Welcome to the MeetUs wiki!
 
-[meetus Live](https://meetus-meetup.herokuapp.com/)
+[MeetUs Live](https://meetus-meetup.herokuapp.com/)
 * [MVP List](https://github.com/SkyisAakash/MeetUs/wiki/MVP-List)
 * [Component Hierarchy with Wireframes](https://github.com/SkyisAakash/MeetUs/wiki/Component-Hierarchy)
 * [Database Schema](https://github.com/SkyisAakash/MeetUs/wiki/Database-Schema)
