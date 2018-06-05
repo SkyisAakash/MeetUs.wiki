@@ -11,6 +11,8 @@
      State: session
 
 # Session Form
+* `SessionButtonsContainer`
+  - State: session
 * `SessionFormContainer`
   - SessionForm
     * Route: `/#/login` and `/#/signup`
@@ -19,8 +21,8 @@
 ![Session Page](https://s26.postimg.cc/6ia6jph6x/session_page.png)
 # Dashboard
 * `MemberHomeHeader`
-* `SearchBar` (can be reused!)
-* `SearchResultGroupsIndex` (empty search criteria for new dashboard)
+* `SearchBarContainer` (can be reused!)
+* `SearchResultGroupsIndexContainer` (empty search criteria for new dashboard)
     - Route: `/#/groups`
     - State: `groups`, `users`
     - Components:
@@ -32,38 +34,43 @@
 # Calendar
 * `FilterOptionsContainer`
 * `Calander`
-* `SearchResultEventIndex` (empty search criteria for new page) (reusable)
+* `SearchResultEventIndexContainer` (empty search criteria for new page) (reusable)
     * Route: `/#/events`
     * State: `events`, `users`
     * Components:
         - `SearchResultEventIndexItem` (reusable)
              * State: `events`, `users`
 
-* `Calender`
-  - `Calender`
-    * Route: `/#/events`
-    * State: `events`
-
 ![Calander Search](https://s26.postimg.cc/b0wqo4reh/Calander2.png)
 
-# Group Show
-* `GroupHeader`
-* `EventIndexItem`(for the next event)
-* `UserItem` (organizer)(reusable)
-* `UserItemIndex` (members of group)(reusable)
-* `EventIndexItem` (for this group) (reusable)
+# Groups
+* `GroupShowContainer`
+  - `GroupHeader`
+  - `EventIndexItem`(for the next event)
+  - `UserItem` (organizer)(reusable)
+  - `UserItemIndex` (members of group)(reusable)
+  - `EventIndexItem` (for this group) (reusable)
     * Route: `/#/groups/:groupId`
     * State: `groups`, `events`, `users`
 
+* `GroupFormContainer` + `GroupForm`
+    - Route: `/#/groups/:groupId/edit` and `/#/groups/new`
+    - State: `errors`
+
 ![group show](https://s26.postimg.cc/piovyocah/Group_show2.png)
 
-# Event Show
-* `EventHeader`
-* `RSVPContainer`(reusable)
-* `EventInfo`
+# Events
+* EventShowContainer
+  - `EventHeader`
+  - `RSVPContainer`(reusable)
+  - `EventInfo`
+  - `UserItemIndex` (Attendees)(reusable)
     * Route: `/#/events`
     * State: `events/:eventId`, `users`
-  - `UserItemIndex` (Attendees)(reusable)
+
+* `EventFormContainer` + `EventForm`
+    - Route: `/#/events/:eventId/edit` and `/#/events/new`
+    - State: `errors`
    
 ![EventShow](https://s26.postimg.cc/craps6hy1/Event_Show_2.png)
 
