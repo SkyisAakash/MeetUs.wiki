@@ -61,10 +61,10 @@
 * `EventHeader`
 * `RSVPContainer`(reusable)
 * `EventInfo`
-  - `UserItemIndex` (Attendees)(reusable)
     * Route: `/#/events`
-    * State: `events`, `users`
-
+    * State: `events/:eventId`, `users`
+  - `UserItemIndex` (Attendees)(reusable)
+   
 ![EventShow](https://s26.postimg.cc/craps6hy1/Event_Show_2.png)
 
 # Search Group/Meeting
@@ -76,6 +76,6 @@
 * `RSVPContainer`(reusable)
   - `RSVPForm`
     * Route: `/#/events/:eventId/RSVP`
-    * State: `groups[:id]`, `users[:id]`
+    * State: `events[:id]`, `users[:id]`
 
 ![RSVP form](https://s26.postimg.cc/hhvdvdzx5/RSVP.png)
