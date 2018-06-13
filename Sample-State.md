@@ -5,15 +5,13 @@
               users: {
                         1: {
                               id: 1,
-                              name: "sky",
-                              group_ids: [1, 2],
-                              event_ids: [5, 7]
+                              username: "sky",
+                              email: "sky@gmail.com"
                            },
                         2: {
                               id: 2,
-                              name: "mark",
-                              group_ids: [1, 2],
-                              event_ids: [5, 7]
+                              username: "mark",
+                              email: "mark@gmail.com"
                             }
                       },
               groups: {
@@ -62,6 +60,20 @@
                                 end_time: "152000"
                               }
                        }
+              groupmembers:  {
+                                66: {
+                                      group_id: 267, user_id: 217
+                                    }
+                                67: {
+                                      group_id: 252, user_id: 217
+                                    }
+                             }
+              eventmembers:  {
+                                22: {
+                                      event_id: 12, user_id: 217
+                                    }
+                             }
+             }
   ui: {
           loading: {
                     indexLoading: false, detailLoading: false
