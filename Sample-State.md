@@ -19,7 +19,7 @@
                                id: 5,
                                title: "Social Services",
                                description: "This group is all about social services",
-                               image_url:"https://s26.postimg.cc/fj2av3cfd/braden-jarvis-625463-unsplash.jpg"",
+                               image_url:"https://s26.postimg.cc/fj2av3cfd/braden-jarvis-625463-unsplash.jpg",
                                organizer_id: 217
                             },
                          6: {
