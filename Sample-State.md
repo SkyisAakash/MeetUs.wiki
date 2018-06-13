@@ -26,7 +26,7 @@
                                id: 6,
                                title: "Health Services",
                                description: "This group is all about Health services",
-                               image_url:"https://s26.postimg.cc/fj2av3cfd/braden-jarvis-663-unsplash.jpg"",
+                               image_url:"https://s26.postimg.cc/fj2av3cfd/braden-jarvis-663-unsplash.jpg",
                                organizer_id: 218
                             }
                       },
