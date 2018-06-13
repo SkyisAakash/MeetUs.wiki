@@ -82,7 +82,5 @@
 # Meeting RSVP
 * `RSVPContainer`(reusable)
   - `RSVPForm`
-    * Route: `/#/events/:eventId/RSVP`
+    * Route: `/#/events/:eventId/`
     * State: `events[:id]`, `users[:id]`
-
-![RSVP form](https://s26.postimg.cc/hhvdvdzx5/RSVP.png)
