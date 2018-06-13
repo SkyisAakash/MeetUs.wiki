@@ -19,19 +19,15 @@
                                id: 5,
                                title: "Social Services",
                                description: "This group is all about social services",
-                               profile_picture: "./assets/pictures/group5.png",
-                               photos: ["./assets/pictures/group51.png", "./assets/pictures/group52.png"],
-                               event_ids: [1,2,3],
-                               user_ids: [3,4,5]
+                               image_url:"https://s26.postimg.cc/fj2av3cfd/braden-jarvis-625463-unsplash.jpg"",
+                               organizer_id: 217
                             },
                          6: {
                                id: 6,
                                title: "Health Services",
                                description: "This group is all about Health services",
-                               profile_picture: "./assets/pictures/group6.png",
-                               photos: ["./assets/pictures/group61.png", "./assets/pictures/group62.png"],
-                               event_ids: [],
-                               user_ids: [5]
+                               image_url:"https://s26.postimg.cc/fj2av3cfd/braden-jarvis-663-unsplash.jpg"",
+                               organizer_id: 218
                             }
                       },
               events: {
@@ -39,25 +35,29 @@
                                 id: 10,
                                 title: "Cuddle Cats",
                                 description: "Cats are the best, so cuddle them",
-                                profile_picture: "./assets/pictures/events/event1.png",
-                                photos: ["./assets/pictures/event11.png", "./assets/pictures/event12.png"],
+                                organizer_id: 217,
+                                group_id: 23,                                
+                                image_url:"https://res.cloudinary.com/dfpqa/image/upload/v15232/hcyoham.jpg",
                                 address: "205, Paws Avenue, CatTown, CA",
-                                start_date: "20102018",
-                                end_date: "21102018",
-                                start_time: "113400",
-                                end_time: "152000"
+                                start_date: "2018-06-04",
+                                end_date: "2018-06-04",
+                                start_time: "2000-01-01T17:00:00.000Z",
+                                end_time: "2000-01-01T18:00:00.000Z",
+                                organizer_id: 217,
+                                group_id: 23
                              },
                          12: {
                                 id: 12,
                                 title: "Cuddle Dogs",
                                 description: "Dogs are the best, so cuddle them",
-                                profile_picture: "./assets/pictures/events/event12.png",
-                                photos: ["./assets/pictures/event121.png", "./assets/pictures/event122.png"],
+                                image_url: "https://res.cloudinary.com/df4s95pqa/image/upload/v152/wryoham.jpg",
                                 address: "305, Woof Street, DogTown, CA",
-                                start_date: "23102018",
-                                end_date: "23102018",
-                                start_time: "113400",
-                                end_time: "152000"
+                                start_date: "2018-05-04",
+                                end_date: "2018-05-04",
+                                start_time: "2000-01-01T17:00:00.000Z",
+                                end_time: "2000-01-01T18:00:00.000Z",
+                                organizer_id: 217,
+                                group_id: 23
                               }
                        }
               groupmembers:  {
