@@ -37,7 +37,7 @@
 | group_id | Integer | not null, Foreign Key, indexed |
 |image_url|string| |
 
-## ```event_index``` for RSVPs
+## ```event_members``` for RSVPs
 
 | Column Name | DataType | Details |
 |-------------|----------|---------|
@@ -45,7 +45,7 @@
 |user_id| Integer| not null, Foreign Key |
 |event_id| Integer| not null, Foreign Key |
 
-## ```group_index```
+## ```group_members```
 
 | Column Name | DataType | Details |
 |-------------|----------|---------|
