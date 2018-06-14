@@ -77,7 +77,7 @@
 # Search Group/Meeting
 * `GroupCategoryList`
 
-![SearchBox](https://s26.postimg.cc/yv5oa8nih/Search1.png)
+![SearchBox](https://s26.postimg.cc/k2hap0g9l/Search2.png)
 
 # Meeting RSVP
 * `RSVPContainer`(reusable)
