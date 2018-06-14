@@ -57,7 +57,7 @@
     - Route: `/#/groups/:groupId/edit` and `/#/groups/new`
     - State: `errors`
 
-![group show](https://s26.postimg.cc/piovyocah/Group_show2.png)
+![group show](https://s26.postimg.cc/jppwiwil5/Group_show3.png)
 
 # Events
 * EventShowContainer
